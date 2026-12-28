@@ -1,0 +1,7 @@
+services:
+  pulseboard:
+    command: pnpm build && pnpm preview --host 0.0.0.0 --port "$PORT"
+    health: /
+    portal:
+      title: Pulseboard 组件展览面板
+      description: 实时动效组件展览。点击任意组件放大，按 T 播放 10 秒导览，按 E 进入自动展览。
